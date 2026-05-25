@@ -7,7 +7,7 @@ Implementacion de Physics-Informed Neural Networks (PINN) para la ecuacion de on
 ```
 PINN_GIT/
 ├── PINN_1D/
-│   ├── main.py              # Orquestador: carga, entrena, valida, generaliza
+│   ├── main.py              # Programa principal: carga, entrena, valida, generaliza
 │   └── src/
 │       ├── __init__.py
 │       ├── data.py           # Carga txt, BC/IC/fuente/dispersos, colocacion 2D, constantes
@@ -18,7 +18,7 @@ PINN_GIT/
 │       └── plotting.py       # Cortes, mapa espacio-tiempo, perdidas, comparativa generalizacion
 │
 └── PINN_2D/
-    ├── main.py               # Orquestador: carga, entrena, valida
+    ├── main.py               # Programa principal: carga, entrena, valida
     └── src/
         ├── __init__.py
         ├── data.py           # Carga .mat, BC/IC/fuente/dispersos, colocacion 3D, constantes
